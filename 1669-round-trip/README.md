@@ -1,8 +1,8 @@
 <h2><a href="https://cses.fi/problemset/task/1669/">Round Trip</a></h2>
 
 **Category:** Graph Algorithms  
-**Language:** C++ (C++17)  
-**Accepted submission:** [19470094](https://cses.fi/problemset/result/19470094/)
+**Language:** Rust (2021)  
+**Accepted submission:** [19470151](https://cses.fi/problemset/result/19470151/)
 
 <ul class="task-constraints">
 <li><b>Time limit:</b> 1.00 s</li>

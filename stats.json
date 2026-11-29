@@ -1,7 +1,11 @@
 {
   "cses": {
-    "lastSynced": "2026-09-19T19:52:34.240Z",
+    "lastSynced": "2026-11-29T06:20:00.474Z",
     "shas": {
+      "1076-sliding-window-median": {
+        "filename": "1076-sliding-window-median.cpp",
+        "submissionId": "18796827"
+      },
       "1093-two-sets-ii": {
         "filename": "1093-two-sets-ii.cpp",
         "submissionId": "18765041"
@@ -74,12 +78,12 @@
         "filename": "3359-minimal-grid-path.cpp",
         "submissionId": "18724394"
       },
-      "1076-sliding-window-median": {
-        "filename": "1076-sliding-window-median.cpp",
-        "submissionId": "18796827"
+      "1669-round-trip": {
+        "filename": "1669-round-trip.cpp",
+        "submissionId": "19470094"
       }
     },
-    "solved": 19,
+    "solved": 20,
     "submissions": {
       "10269357": "1628-meet-in-the-middle",
       "10271121": "1642-sum-of-four-values",
@@ -99,7 +103,8 @@
       "18765502": "1140-projects",
       "18775767": "1653-elevator-rides",
       "18793381": "2220-counting-numbers",
-      "18796827": "1076-sliding-window-median"
+      "18796827": "1076-sliding-window-median",
+      "19470094": "1669-round-trip"
     }
   }
 }
